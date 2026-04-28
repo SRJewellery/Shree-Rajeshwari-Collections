@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Jewellery Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {font-family: Arial; margin:0; background:#fff;}
+    header {background:black; color:white; padding:15px; text-align:center;}
+    .products {display:grid; grid-template-columns:repeat(2,1fr); gap:10px; padding:10px;}
+    .card {border:1px solid #ddd; padding:10px; text-align:center;}
+    img {width:100%; border-radius:10px;}
+    button {
+      background:#25D366; color:white; border:none;
+      padding:10px; width:100%; border-radius:5px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>💎 My Jewellery Store</h2>
+</header>
+
+<div class="products">
+
+  <div class="card">
+    <img src="https://via.placeholder.com/300">
+    <h4>Necklace Set</h4>
+    <p>₹299</p>
+    <button onclick="order('Necklace Set - ₹299')">Order on WhatsApp</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/300">
+    <h4>Earrings</h4>
+    <p>₹149</p>
+    <button onclick="order('Earrings - ₹149')">Order on WhatsApp</button>
+  </div>
+
+</div>
+
+<script>
+function order(product){
+  let phone = "918285166058"; // apna number daalo
+  let msg = "Hello, mujhe yeh product chahiye: " + product;
+  window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(msg));
+}
+</script>
+
+</body>
+</html>
